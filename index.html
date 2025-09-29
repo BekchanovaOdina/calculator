@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Arifmetik Kalkulyator</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Arifmetik kalkulyator</h1>
+    <form>
+      <input id="num1" type="text" placeholder="1-sonni kiriting">
+      <input id="num2" type="text" placeholder="2-sonni kiriting">
+      <input id="result" readonly disabled placeholder="Natija">
+    </form>
+
+    <div class="buttons">
+      <button type="button" onclick="add()">+</button>
+      <button type="button" onclick="sub()">-</button>
+      <button type="button" onclick="mul()">*</button>
+      <button type="button" onclick="div()">/</button>
+      <button type="button" onclick="power()">Daraja</button>
+      <button type="button" onclick="clearCalc()">Clear</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
